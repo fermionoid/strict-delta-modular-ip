@@ -4,9 +4,11 @@
 
 ## English
 
+This repository continues the [public draft at 437bec55](https://github.com/fermionoid/deterministic-exact-matching/tree/437bec55d3589f12e4ea5d81da67498deda4eb65/research/strict-delta). The [initial import](https://github.com/fermionoid/strict-delta-modular-ip/tree/360a3829ec034a44f62b937cd4c8cc95f4f57276) preserves all 17 files byte for byte. The original discussion remains in [Issue #3](https://github.com/fermionoid/deterministic-exact-matching/issues/3). The imported Git tree is `a1233011325e8b9b710411a9bec7961749efec42`.
+
 **Candidate proof, awaiting independent review.** The proposed result is deterministic polynomial-time **feasibility and witness recovery** for every fixed positive Δ when the integer matrix has full column rank and all its nonzero maximal minors have absolute value Δ. It does not settle arbitrary linear optimization, general Δ-modular IP or unrestricted Exact Matching.
 
-[Chao Xu pointed out the connection](https://github.com/fermionoid/deterministic-exact-matching/issues/3#issuecomment-7792668250). In response to @fermionoid's question, Codex developed this reconstruction and wrote the proofs and checks. The target and the [repository drafts at 777ae2817e4f](https://github.com/fermionoid/deterministic-exact-matching/tree/777ae2817e4f9a86ff0a06b2fe44d5fd02395312/research) were known, including the fixed-group proof, the order-four reduction in [klein.md](../klein.md) and the [prime-pinning draft](../prime-pinning/README.md). This is an internal, proof-aware investigation. It does not claim to reproduce Chao Xu's argument or establish priority.
+[Chao Xu pointed out the connection](https://github.com/fermionoid/deterministic-exact-matching/issues/3#issuecomment-7792668250). In response to @fermionoid's question, Codex developed this reconstruction and wrote the proofs and checks. The target and the [repository drafts at 777ae2817e4f](https://github.com/fermionoid/deterministic-exact-matching/tree/777ae2817e4f9a86ff0a06b2fe44d5fd02395312/research) were known, including the fixed-group proof, the order-four reduction in [klein.md](https://github.com/fermionoid/deterministic-exact-matching/blob/777ae2817e4f9a86ff0a06b2fe44d5fd02395312/research/klein.md) and the [prime-pinning draft](https://github.com/fermionoid/deterministic-exact-matching/blob/777ae2817e4f9a86ff0a06b2fe44d5fd02395312/research/prime-pinning/README.md). This is an internal, proof-aware investigation. It does not claim to reproduce Chao Xu's argument or establish priority.
 
 ### What to check
 
@@ -18,6 +20,8 @@
 [Conditional optimization](conditional-optimization.md) and [non-strict cases](beyond-strict.md) are separate exploratory extensions. They are not inputs to the main proof. The [depth-four obstruction in Remark 24](https://doi.org/10.1007/s10107-024-02148-2) still applies to the earlier recursion.
 
 ## 中文
+
+本仓库从 [Exact Matching 公开稿 437bec55](https://github.com/fermionoid/deterministic-exact-matching/tree/437bec55d3589f12e4ea5d81da67498deda4eb65/research/strict-delta) 独立发展。首次导入的 17 个文件与原目录逐字节一致。原讨论保留在 [Issue #3](https://github.com/fermionoid/deterministic-exact-matching/issues/3)，上游依赖见[固定群草稿定理 2](https://github.com/fermionoid/deterministic-exact-matching/blob/777ae2817e4f9a86ff0a06b2fe44d5fd02395312/research/fixed-group.md)。
 
 **待独立复核的候选证明。** 对每个固定正整数 Δ，目标是在整数矩阵满列秩、所有非零满阶子式绝对值均为 Δ 时，用确定性多项式时间判定可行性并构造整数解。任意线性目标优化、一般 Δ 模整数规划和不受限的 Exact Matching 仍未在这里解决。
 
